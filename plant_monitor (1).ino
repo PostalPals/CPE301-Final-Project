@@ -1,4 +1,4 @@
-//Tiago Shettini, Nicholas, Nicholas P Sankovich
+//Tiago Shettini, Nicholas P Sankovich
 
 #include <LiquidCrystal.h>
 
